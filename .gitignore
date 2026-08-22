@@ -1,0 +1,16 @@
+# === ARCHIVOS GIGANTES DEL CLIENTE ===
+recursos/*.drag
+
+# === VISUAL BASIC 6 ===
+*.vbp.bak
+*.vbw
+*.lvw
+*.csi
+*.scc
+
+# === ARCHIVOS DEL SISTEMA ===
+Thumbs.db
+Desktop.ini
+
+# === LOGS ===
+*.log
